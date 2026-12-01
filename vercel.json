@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/acerca-de", "destination": "/", "permanent": true },
+    { "source": "/acerca-de/", "destination": "/", "permanent": true }
+  ]
+}
